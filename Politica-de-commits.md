@@ -32,7 +32,7 @@ Si no se especifica el número de versión, se considera que es la `1`.
 
 ## ✅ Ejemplo Final  
 
-Closed S1#12 Fix S2#8 3 Updated S3#5 Unfinished S1#10 2 Doc S4#1
+Closed S1#12
 
 Este formato facilitará la trazabilidad y claridad en el historial de commits.
 
