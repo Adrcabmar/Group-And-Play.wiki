@@ -1,4 +1,4 @@
-# 🏛 Bienvenido a la Wiki de mi TFG
+# 🏛 Bienvenido a la Wiki de mi Group And Play
 
 ¡Hola y bienvenido! 👋  
 
